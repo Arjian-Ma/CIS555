@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{QUERY}} - Search Results</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <h2><a href="/" style="text-decoration:none;color:#1a73e8">Search</a></h2>
+        <form action="/search" method="GET">
+            <div class="search-box">
+                <input type="text" name="q" value="{{QUERY_VAL}}">
+                <button type="submit">Search</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="stats">
+        {{STATS}}
+    </div>
+
+    <div class="results-container">
+        {{RESULTS}}
+    </div>
+
+</body>
+
+</html>

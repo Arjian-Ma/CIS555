@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.header {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #1a73e8;
+    font-size: 48px;
+}
+
+.search-box {
+    margin: 20px 0;
+    display: flex;
+    gap: 10px;
+}
+
+input[type="text"], 
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 24px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 24px;
+    background: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #1557b0;
+}
+
+.stats {
+    color: #70757a;
+    font-size: 14px;
+    margin: 20px 0;
+}
+
+.result {
+    margin: 20px 0;
+}
+
+.result-title {
+    font-size: 20px;
+    color: #1a0dab;
+    text-decoration: none;
+}
+
+.result-title:hover {
+    text-decoration: underline;
+}
+
+.result-url {
+    color: #006621;
+    font-size: 14px;
+    margin: 2px 0;
+}
+
+.result-snippet {
+    color: #545454;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 5px;
+}
+
+.debug {
+    background: #f0f0f0;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 12px;
+    font-family: monospace;
+}
